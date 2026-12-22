@@ -1,6 +1,10 @@
 # Hola, soy Lucas Burgos
 
-Hago apps de escritorio para Windows: herramientas pequeñas, en español y sin cuentas ni nube. También soy parte de [Harpa SpA](https://github.com/Harpa-SpA).
+Hago apps de escritorio para Windows: herramientas pequeñas, en español y sin cuentas ni nube.
+
+Soy cofundador de [Harpa SpA](https://github.com/Harpa-SpA), donde me centro en el modelamiento de datos y el desarrollo de sistemas.
+
+Puedes encontrarme en [LinkedIn](https://www.linkedin.com/in/lucasburgosloyola/).
 
 <img src="https://skillicons.dev/icons?i=rust,tauri,svelte,ts,js,py,docker,githubactions" alt="Rust, Tauri, Svelte, TypeScript, JavaScript, Python, Docker y GitHub Actions">
 
@@ -22,7 +26,7 @@ Una ventana para [yt-dlp](https://github.com/yt-dlp/yt-dlp). Pegas un enlace, el
 
 ## In English
 
-I'm Lucas Burgos. I build small Windows desktop apps, with no accounts and no cloud. I'm also part of [Harpa SpA](https://github.com/Harpa-SpA).
+I'm Lucas Burgos. I build small Windows desktop apps, with no accounts and no cloud. I'm also a co-founder of [Harpa SpA](https://github.com/Harpa-SpA), where I focus on data modeling and systems development. Find me on [LinkedIn](https://www.linkedin.com/in/lucasburgosloyola/).
 
 - **[Quipboard](https://github.com/Burgos100/quipboard)**: a soundboard that plays to your headphones and your voice chat, mixed with your microphone. In development.
 - **[Cliptomaniac](https://github.com/Burgos100/cliptomaniac)**: a window for yt-dlp. Paste a link, pick the quality and download.
